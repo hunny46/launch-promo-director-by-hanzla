@@ -1,4 +1,4 @@
-# Launch Promo Director
+# Launch Promo Director by Hanzla
 
 Write and direct launch promos around one audience, a credible product benefit and a call to action.
 
